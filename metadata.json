@@ -1,0 +1,5 @@
+{
+  "name": "PhishShield AI",
+  "description": "An advanced phishing detection platform powered by Gemini AI to identify malicious URLs and deceptive email content with high precision.",
+  "requestFramePermissions": []
+}
